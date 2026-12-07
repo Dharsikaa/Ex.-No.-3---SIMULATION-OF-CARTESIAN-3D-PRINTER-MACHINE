@@ -64,6 +64,16 @@ and press/select ENTER. Now observe the movement of the z-axis assembly.
 
 ## Output:
 
+<img width="1014" height="751" alt="Screenshot (150)" src="https://github.com/user-attachments/assets/48b8ef99-3995-407b-a5b1-4961af675f25" />
+
+<img width="1011" height="707" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/422a0b44-f194-44cd-98ab-c69f2447b295" />
+
+<img width="1015" height="736" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/6da0d0a7-c717-42d4-a73b-a5c2819a030e" />
+
+<img width="954" height="728" alt="Screenshot (153)" src="https://github.com/user-attachments/assets/7304245f-7996-4f3f-97dc-c38e17bc42e9" />
+
+<img width="1011" height="797" alt="Screenshot (154)" src="https://github.com/user-attachments/assets/0f022d20-0ce2-4020-beb0-7863eb245e73" />
+
 ### Name: Dharsika.R
 ### Register Number:26017563
 
